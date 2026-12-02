@@ -1,0 +1,8 @@
+-r requirements.txt
+pyinstaller==6.11.1
+pyinstaller-hooks-contrib==2024.11
+packaging==24.2
+altgraph==0.17.4
+setuptools==75.6.0
+pefile==2023.2.7; sys_platform == "win32"
+pywin32-ctypes==0.2.3; sys_platform == "win32"
